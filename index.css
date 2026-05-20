@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-fbi-dark text-fbi-text;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-fbi-dark;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-fbi-border rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-fbi-muted;
+  }
+}
+
+@layer components {
+  .intel-card {
+    @apply bg-fbi-panel border border-fbi-border rounded-lg overflow-hidden;
+  }
+
+  .intel-card-header {
+    @apply px-4 py-3 border-b border-fbi-border bg-fbi-panel/50 flex items-center justify-between;
+  }
+
+  .intel-table {
+    @apply w-full text-sm;
+  }
+
+  .intel-table th {
+    @apply px-4 py-3 text-left text-xs font-medium text-fbi-muted uppercase tracking-wider bg-fbi-panel/80 border-b border-fbi-border;
+  }
+
+  .intel-table td {
+    @apply px-4 py-3 border-b border-fbi-border/50 text-fbi-text;
+  }
+
+  .intel-table tr:hover td {
+    @apply bg-fbi-panel/80;
+  }
+
+  .intel-input {
+    @apply bg-fbi-panel border border-fbi-border rounded px-3 py-2 text-sm text-fbi-text placeholder-fbi-muted focus:outline-none focus:border-fbi-accent focus:ring-1 focus:ring-fbi-accent/30 transition-all;
+  }
+
+  .intel-btn {
+    @apply px-4 py-2 rounded text-sm font-medium transition-all duration-200 flex items-center gap-2;
+  }
+
+  .intel-btn-primary {
+    @apply intel-btn bg-fbi-accent/10 text-fbi-accent border border-fbi-accent/30 hover:bg-fbi-accent/20;
+  }
+
+  .intel-btn-danger {
+    @apply intel-btn bg-fbi-danger/10 text-fbi-danger border border-fbi-danger/30 hover:bg-fbi-danger/20;
+  }
+
+  .intel-btn-ghost {
+    @apply intel-btn text-fbi-muted hover:text-fbi-text hover:bg-fbi-panel;
+  }
+
+  .priority-critical {
+    @apply bg-fbi-danger/15 text-fbi-danger border border-fbi-danger/30;
+  }
+
+  .priority-high {
+    @apply bg-fbi-warning/15 text-fbi-warning border border-fbi-warning/30;
+  }
+
+  .priority-medium {
+    @apply bg-fbi-accent/15 text-fbi-accent border border-fbi-accent/30;
+  }
+
+  .priority-low {
+    @apply bg-fbi-success/15 text-fbi-success border border-fbi-success/30;
+  }
+
+  .status-active {
+    @apply bg-fbi-success/15 text-fbi-success;
+  }
+
+  .status-cold {
+    @apply bg-fbi-muted/15 text-fbi-muted;
+  }
+
+  .status-closed {
+    @apply bg-fbi-border/30 text-fbi-muted;
+  }
+
+  .status-pending {
+    @apply bg-fbi-warning/15 text-fbi-warning;
+  }
+}
+
+@layer utilities {
+  .text-shadow-glow {
+    text-shadow: 0 0 10px currentColor;
+  }
+
+  .border-glow {
+    box-shadow: 0 0 15px -3px var(--tw-shadow-color);
+  }
+}
